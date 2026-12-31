@@ -391,6 +391,72 @@
 			],
 			"isBackground": false,
 			"problemMatcher": []
+		},
+		{
+			"label": "Commit VS Code Tasks",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"commit",
+				"-m",
+				"Update VS Code task configuration"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Push VS Code Tasks",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"push",
+				"origin",
+				"main"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Confirm Pushed Repository",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"status",
+				"--short",
+				"--branch"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run CIN Checker Tests",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"test"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Commit Vercel Configuration",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"add",
+				"-A"
+			],
+			"isBackground": false,
+			"problemMatcher": []
 		}
 	]
 }
