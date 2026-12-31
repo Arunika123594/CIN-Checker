@@ -307,6 +307,90 @@
 			],
 			"isBackground": false,
 			"problemMatcher": []
+		},
+		{
+			"label": "Commit Line Ending Rules",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"commit",
+				"-m",
+				"Add line ending normalization"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Push Line Ending Commit",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"push",
+				"origin",
+				"main"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Verify Final Repository Status",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"status",
+				"--short",
+				"--branch"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Inspect Remaining Change",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"diff",
+				"--stat",
+				"--",
+				".vscode/tasks.json"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Review VS Code Task Diff",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"diff",
+				"--",
+				".vscode/tasks.json"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Stage VS Code Tasks",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"add",
+				"-A"
+			],
+			"isBackground": false,
+			"problemMatcher": []
 		}
 	]
 }
