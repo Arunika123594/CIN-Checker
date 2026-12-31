@@ -1,0 +1,13 @@
+{
+  "name": "cin-checker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test backend/tests/*.test.js",
+    "start": "node backend/src/server.js",
+    "dev": "node --watch backend/src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
