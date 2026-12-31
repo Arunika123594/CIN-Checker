@@ -97,6 +97,120 @@
 			],
 			"isBackground": false,
 			"problemMatcher": []
+		},
+		{
+			"label": "Review Staged Files",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"diff",
+				"--cached",
+				"--stat"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Verify Staged Changes",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"status",
+				"--short"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Commit Project Files",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"commit",
+				"-m",
+				"Initial commit"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Add GitHub Remote",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"remote",
+				"add",
+				"origin",
+				"https://github.com/Arunika123594/CIN-Checker.git"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Push to GitHub",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"push",
+				"-u",
+				"origin",
+				"main"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Verify GitHub Push",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"status",
+				"--short",
+				"--branch"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Check VS Code File Diff",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"diff",
+				"--stat",
+				"--",
+				".vscode/tasks.json"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Stage VS Code Configuration",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"add",
+				"--",
+				".vscode/tasks.json"
+			],
+			"isBackground": false,
+			"problemMatcher": []
 		}
 	]
 }
