@@ -211,6 +211,102 @@
 			],
 			"isBackground": false,
 			"problemMatcher": []
+		},
+		{
+			"label": "Commit VS Code Configuration",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"commit",
+				"-m",
+				"Normalize VS Code task configuration"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Push Final Changes",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"push",
+				"origin",
+				"main"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Confirm Clean Repository",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"status",
+				"--short",
+				"--branch"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Stage Line Ending Change",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"add",
+				"--",
+				".vscode/tasks.json"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Check Normalized Status",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"status",
+				"--porcelain=v1"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Stage Line Ending Configuration",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"add",
+				"--",
+				"-A"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Stage Final Normalization",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"add",
+				"-A"
+			],
+			"isBackground": false,
+			"problemMatcher": []
 		}
 	]
 }
