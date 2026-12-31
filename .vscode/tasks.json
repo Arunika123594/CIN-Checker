@@ -457,6 +457,61 @@
 			],
 			"isBackground": false,
 			"problemMatcher": []
+		},
+		{
+			"label": "Commit Vercel Support",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"commit",
+				"-m",
+				"Add Vercel deployment configuration"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Push Vercel Configuration",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"push",
+				"origin",
+				"main"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Verify Git Status",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"status",
+				"--short",
+				"--branch"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Commit AI Chat Exports",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				"D:\\CIN Checker",
+				"add",
+				"-A"
+			],
+			"isBackground": false,
+			"problemMatcher": []
 		}
 	]
 }
